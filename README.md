@@ -2,6 +2,10 @@
 
 **Your media library, on your own hardware.**
 
+![Illustrative home media setup with a small server and a library on a TV](docs/assets/readme-cover.jpg)
+
+*AI-generated home setup concept; not a Plexyfin screenshot.*
+
 Plexyfin turns folders of movies, shows and music into a browser library with artwork, search and playback. It takes inspiration from Jellyfin’s self-hosting and Plex’s library experience.
 
 [Run locally](#run-locally-with-docker) · [Run without Docker](#run-without-docker) · [Troubleshooting](#troubleshooting) · [Contributing](CONTRIBUTING.md)
